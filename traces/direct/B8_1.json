@@ -1,0 +1,24 @@
+{
+  "model": "qwen3:8b",
+  "setup": "direct",
+  "status": "done",
+  "final": {
+    "symbol": "partition_all",
+    "summary": "The function raises a LookupError when the length of the sequence is not divisible by the partition size, instead of returning a tuple with the remaining elements.",
+    "bug_location": "toolz/itertoolz.py:723",
+    "fix": {
+      "file": "toolz/itertoolz.py",
+      "old": "if prev[-1] is no_pad:\n            try:\n                # If seq defines __len__, then\n                # we can quickly calculate where no_pad starts\n                end = len(seq) // n\n                if prev[end - 1] is no_pad or prev[end] is not no_pad:\n                    raise LookupError(\n                        'The sequence passed to `parition_all` has invalid length'\n                    )\n                yield prev[:end]\n            except TypeError:\n                # Get first index of no_pad without using .index()\n                # https://github.com/pytoolz/toolz/issues/387\n                # Binary search from CPython's bisect module,\n                # modified for identity testing.\n                lo, hi = 0, n\n                while lo < hi:\n                    mid = (lo + hi) // 2\n                    if prev[mid] is no_pad:\n                        hi = mid\n                    else:\n                        lo = mid + 1\n                yield prev[:lo]\n        else:\n            yield prev",
+      "new": "if prev[-1] is no_pad:\n            try:\n                # If seq defines __len__, then\n                # we can quickly calculate where no_pad starts\n                end = len(seq) // n\n                yield prev[:end]\n            except TypeError:\n                # Get first index of no_pad without using .index()\n                # https://github.com/pytoolz/toolz/issues/387\n                # Binary search from CPython's bisect module,\n                # modified for identity testing.\n                lo, hi = 0, n\n                while lo < hi:\n                    mid = (lo + hi) // 2\n                    if prev[mid] is no_pad:\n                        hi = mid\n                    else:\n                        lo = mid + 1\n                yield prev[:lo]\n        else:\n            yield prev"
+    },
+    "related": [
+      "partition",
+      "zip_longest"
+    ]
+  },
+  "raw_reply": "{\n  \"symbol\": \"partition_all\",\n  \"summary\": \"The function raises a LookupError when the length of the sequence is not divisible by the partition size, instead of returning a tuple with the remaining elements.\",\n  \"bug_location\": \"toolz/itertoolz.py:723\",\n  \"fix\": {\n    \"file\": \"toolz/itertoolz.py\",\n    \"old\": \"if prev[-1] is no_pad:\\n            try:\\n                # If seq defines __len__, then\\n                # we can quickly calculate where no_pad starts\\n                end = len(seq) // n\\n                if prev[end - 1] is no_pad or prev[end] is not no_pad:\\n                    raise LookupError(\\n                        'The sequence passed to `parition_all` has invalid length'\\n                    )\\n                yield prev[:end]\\n            except TypeError:\\n                # Get first index of no_pad without using .index()\\n                # https://github.com/pytoolz/toolz/issues/387\\n                # Binary search from CPython's bisect module,\\n                # modified for identity testing.\\n                lo, hi = 0, n\\n                while lo < hi:\\n                    mid = (lo + hi) // 2\\n                    if prev[mid] is no_pad:\\n                        hi = mid\\n                    else:\\n                        lo = mid + 1\\n                yield prev[:lo]\\n        else:\\n            yield prev\",\n    \"new\": \"if prev[-1] is no_pad:\\n            try:\\n                # If seq defines __len__, then\\n                # we can quickly calculate where no_pad starts\\n                end = len(seq) // n\\n                yield prev[:end]\\n            except TypeError:\\n                # Get first index of no_pad without using .index()\\n                # https://github.com/pytoolz/toolz/issues/387\\n                # Binary search from CPython's bisect module,\\n                # modified for identity testing.\\n                lo, hi = 0, n\\n                while lo < hi:\\n                    mid = (lo + hi) // 2\\n                    if prev[mid] is no_pad:\\n                        hi = mid\\n                    else:\\n                        lo = mid + 1\\n                yield prev[:lo]\\n        else:\\n            yield prev\"\n  },\n  \"related\": [\"partition\", \"zip_longest\"]\n}",
+  "seconds": 298.6,
+  "steps": 1,
+  "question": "list(partition_all(2, [1, 2, 3, 4, 5])) raises LookupError about an invalid length instead of returning [(1, 2), (3, 4), (5,)].",
+  "pasted_file": "toolz/itertoolz.py"
+}

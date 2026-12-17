@@ -1,0 +1,23 @@
+{
+  "model": "qwen3:8b",
+  "setup": "direct",
+  "status": "done",
+  "final": {
+    "symbol": "toolz.recipes.countby",
+    "summary": "The `countby` function is using `frequencies` on a mapped sequence, but it's not grouping by the key function correctly. This is because `frequencies` is being applied to the mapped values, not the original elements, leading to incorrect counts.",
+    "bug_location": "toolz/recipes.py:24",
+    "fix": {
+      "file": "toolz/recipes.py",
+      "old": "return frequencies(map(key, seq))",
+      "new": "return frequencies(map(lambda x: (key(x), x), seq))"
+    },
+    "related": [
+      "toolz.itertoolz.frequencies"
+    ]
+  },
+  "raw_reply": "{\n  \"symbol\": \"toolz.recipes.countby\",\n  \"summary\": \"The `countby` function is using `frequencies` on a mapped sequence, but it's not grouping by the key function correctly. This is because `frequencies` is being applied to the mapped values, not the original elements, leading to incorrect counts.\",\n  \"bug_location\": \"toolz/recipes.py:24\",\n  \"fix\": {\n    \"file\": \"toolz/recipes.py\",\n    \"old\": \"return frequencies(map(key, seq))\",\n    \"new\": \"return frequencies(map(lambda x: (key(x), x), seq))\"\n  },\n  \"related\": [\"toolz.itertoolz.frequencies\"]\n}",
+  "seconds": 24.5,
+  "steps": 1,
+  "question": "countby(len, ['cat', 'mouse', 'dog']) returns {3: 1, 5: 1} but should return {3: 2, 5: 1}.",
+  "pasted_file": "toolz/recipes.py"
+}

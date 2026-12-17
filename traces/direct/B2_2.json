@@ -1,0 +1,23 @@
+{
+  "model": "qwen3:8b",
+  "setup": "direct",
+  "status": "done",
+  "final": {
+    "symbol": "merge",
+    "summary": "The `merge` function does not accept the `factory` keyword argument because it is not properly handled in the function signature. The `factory` argument is expected to be passed as a keyword argument, but the function is defined without it in the parameter list.",
+    "bug_location": "toolz/dicttoolz.py:19",
+    "fix": {
+      "file": "toolz/dicttoolz.py",
+      "old": "def merge(*dicts, **kwargs):",
+      "new": "def merge(*dicts, factory=dict, **kwargs):"
+    },
+    "related": [
+      "_get_factory"
+    ]
+  },
+  "raw_reply": "{\n  \"symbol\": \"merge\",\n  \"summary\": \"The `merge` function does not accept the `factory` keyword argument because it is not properly handled in the function signature. The `factory` argument is expected to be passed as a keyword argument, but the function is defined without it in the parameter list.\",\n  \"bug_location\": \"toolz/dicttoolz.py:19\",\n  \"fix\": {\n    \"file\": \"toolz/dicttoolz.py\",\n    \"old\": \"def merge(*dicts, **kwargs):\",\n    \"new\": \"def merge(*dicts, factory=dict, **kwargs):\"\n  },\n  \"related\": [\"_get_factory\"]\n}",
+  "seconds": 81.7,
+  "steps": 1,
+  "question": "merge({1: 2}, {3: 4}, factory=OrderedDict) raises TypeError: merge() got an unexpected keyword argument 'factory'.",
+  "pasted_file": "toolz/dicttoolz.py"
+}

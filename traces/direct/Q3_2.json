@@ -1,0 +1,28 @@
+{
+  "model": "qwen3:8b",
+  "setup": "direct",
+  "status": "done",
+  "final": {
+    "symbol": "_get_factory",
+    "summary": "The _get_factory function is used to determine the factory (typically a dictionary class) to use for creating new dictionaries in various dictionary manipulation functions. It allows for customization of the dictionary type, such as using OrderedDict or defaultdict, and ensures that any unexpected keyword arguments are raised as errors.",
+    "citations": [
+      "toolz/dicttoolz.py:11| def _get_factory(f, kwargs):",
+      "toolz/dicttoolz.py:12|     factory = kwargs.pop('factory', dict)",
+      "toolz/dicttoolz.py:13|     if kwargs:",
+      "toolz/dicttoolz.py:14|         raise TypeError(\"{}() got an unexpected keyword argument \"",
+      "toolz/dicttoolz.py:15|                         \"'{}'\".format(f.__name__, kwargs.popitem()[0]))"
+    ],
+    "related": [
+      "merge",
+      "merge_with",
+      "dissoc",
+      "assoc_in",
+      "update_in"
+    ]
+  },
+  "raw_reply": "{\n  \"symbol\": \"_get_factory\",\n  \"summary\": \"The _get_factory function is used to determine the factory (typically a dictionary class) to use for creating new dictionaries in various dictionary manipulation functions. It allows for customization of the dictionary type, such as using OrderedDict or defaultdict, and ensures that any unexpected keyword arguments are raised as errors.\",\n  \"citations\": [\n    \"toolz/dicttoolz.py:11| def _get_factory(f, kwargs):\",\n    \"toolz/dicttoolz.py:12|     factory = kwargs.pop('factory', dict)\",\n    \"toolz/dicttoolz.py:13|     if kwargs:\",\n    \"toolz/dicttoolz.py:14|         raise TypeError(\\\"{}() got an unexpected keyword argument \\\"\",\n    \"toolz/dicttoolz.py:15|                         \\\"'{}'\\\".format(f.__name__, kwargs.popitem()[0]))\"\n  ],\n  \"related\": [\"merge\", \"merge_with\", \"dissoc\", \"assoc_in\", \"update_in\"]\n}",
+  "seconds": 73.7,
+  "steps": 1,
+  "question": "What is _get_factory for, and which functions use it?",
+  "pasted_file": "toolz/dicttoolz.py"
+}

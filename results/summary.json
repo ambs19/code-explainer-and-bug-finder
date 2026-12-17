@@ -1,0 +1,1133 @@
+{
+  "summary": {
+    "direct": {
+      "bug_runs": 24,
+      "answered": 100,
+      "localized_symbol": 62.5,
+      "localized_line": 4.2,
+      "localized_line_pm2": 29.2,
+      "fixed": 25.0,
+      "bug_unsupported_rate": 43.3,
+      "bug_mean_seconds": 155.7,
+      "qa_runs": 15,
+      "qa_answered": 100,
+      "qa_related_precision": 39.0,
+      "qa_related_recall": 86.7,
+      "qa_facts": 53.3,
+      "qa_unsupported_rate": 31.5
+    },
+    "nochecks": {
+      "bug_runs": 16,
+      "answered": 31.2,
+      "localized_symbol": 25.0,
+      "localized_line": 25.0,
+      "localized_line_pm2": 25.0,
+      "fixed": 25.0,
+      "bug_unsupported_rate": 24.0,
+      "bug_mean_seconds": 308.3,
+      "qa_runs": 10,
+      "qa_answered": 100,
+      "qa_related_precision": 90.0,
+      "qa_related_recall": 81.7,
+      "qa_facts": 100,
+      "qa_unsupported_rate": 5.3
+    },
+    "agent": {
+      "bug_runs": 16,
+      "answered": 37.5,
+      "localized_symbol": 31.2,
+      "localized_line": 25.0,
+      "localized_line_pm2": 31.2,
+      "fixed": 37.5,
+      "bug_unsupported_rate": 0.0,
+      "bug_mean_seconds": 437.3,
+      "qa_runs": 10,
+      "qa_answered": 100,
+      "qa_related_precision": 100.0,
+      "qa_related_recall": 86.7,
+      "qa_facts": 80.0,
+      "qa_unsupported_rate": 0.0
+    }
+  },
+  "per_task": {
+    "direct/B1": [
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 1,
+        "steps": 1,
+        "seconds": 23.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 1,
+        "steps": 1,
+        "seconds": 31.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 1,
+        "steps": 1,
+        "seconds": 24.5
+      }
+    ],
+    "direct/B2": [
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 1,
+        "seconds": 91.8
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 1,
+        "seconds": 81.7
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 1,
+        "seconds": 64.2
+      }
+    ],
+    "direct/B3": [
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 1,
+        "steps": 1,
+        "seconds": 106.2
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 310.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": true,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 1,
+        "seconds": 258.5
+      }
+    ],
+    "direct/B4": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 1,
+        "seconds": 71.5
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 1,
+        "seconds": 78.1
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 1,
+        "steps": 1,
+        "seconds": 70.0
+      }
+    ],
+    "direct/B5": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 85.0
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 244.7
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 83.1
+      }
+    ],
+    "direct/B6": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 209.9
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 149.2
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 238.8
+      }
+    ],
+    "direct/B7": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 5,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 240.0
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 197.2
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 5,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 258.3
+      }
+    ],
+    "direct/B8": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 298.6
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 240.3
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": false,
+        "claims": 5,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 281.0
+      }
+    ],
+    "direct/Q1": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 9,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 23.3
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 9,
+        "unsupported": 1,
+        "steps": 1,
+        "seconds": 20.5
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 9,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 29.6
+      }
+    ],
+    "direct/Q2": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "facts_ok": true,
+        "claims": 10,
+        "unsupported": 5,
+        "steps": 1,
+        "seconds": 286.2
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "facts_ok": true,
+        "claims": 10,
+        "unsupported": 6,
+        "steps": 1,
+        "seconds": 222.0
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.2,
+        "recall": 0.3333333333333333,
+        "facts_ok": true,
+        "claims": 10,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 322.4
+      }
+    ],
+    "direct/Q3": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 11,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 85.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.6,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 10,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 73.7
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 11,
+        "unsupported": 3,
+        "steps": 1,
+        "seconds": 96.2
+      }
+    ],
+    "direct/Q4": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.2,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 10,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 90.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.25,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 10,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 87.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.2,
+        "recall": 1.0,
+        "facts_ok": false,
+        "claims": 10,
+        "unsupported": 4,
+        "steps": 1,
+        "seconds": 98.9
+      }
+    ],
+    "direct/Q5": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 9,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 253.5
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 9,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 225.8
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 9,
+        "unsupported": 2,
+        "steps": 1,
+        "seconds": 286.4
+      }
+    ],
+    "nochecks/B1": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 1,
+        "steps": 6,
+        "seconds": 144.3
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 1,
+        "steps": 6,
+        "seconds": 130.4
+      }
+    ],
+    "nochecks/B2": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 409.6
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 288.0
+      }
+    ],
+    "nochecks/B3": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 506.9
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 5,
+        "unsupported": 1,
+        "steps": 6,
+        "seconds": 163.0
+      }
+    ],
+    "nochecks/B4": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 264.0
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 243.3
+      }
+    ],
+    "nochecks/B5": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 320.5
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 473.1
+      }
+    ],
+    "nochecks/B6": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 1,
+        "steps": 4,
+        "seconds": 117.6
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 2,
+        "steps": 6,
+        "seconds": 146.2
+      }
+    ],
+    "nochecks/B7": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 435.1
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 465.8
+      }
+    ],
+    "nochecks/B8": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 291.5
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 534.1
+      }
+    ],
+    "nochecks/Q1": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 60.7
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 0.5,
+        "facts_ok": true,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 65.8
+      }
+    ],
+    "nochecks/Q2": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "facts_ok": true,
+        "claims": 9,
+        "unsupported": 1,
+        "steps": 4,
+        "seconds": 108.9
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "facts_ok": true,
+        "claims": 8,
+        "unsupported": 1,
+        "steps": 4,
+        "seconds": 101.9
+      }
+    ],
+    "nochecks/Q3": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 8,
+        "unsupported": 1,
+        "steps": 5,
+        "seconds": 65.1
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 8,
+        "unsupported": 0,
+        "steps": 5,
+        "seconds": 56.6
+      }
+    ],
+    "nochecks/Q4": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 3,
+        "seconds": 76.9
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 3,
+        "seconds": 59.2
+      }
+    ],
+    "nochecks/Q5": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 6,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 59.5
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 6,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 54.8
+      }
+    ],
+    "agent/B1": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 0,
+        "steps": 6,
+        "seconds": 173.2
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 0,
+        "steps": 6,
+        "seconds": 156.0
+      }
+    ],
+    "agent/B2": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 8,
+        "seconds": 211.0
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 536.4
+      }
+    ],
+    "agent/B3": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 575.5
+      },
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": true,
+        "claims": 6,
+        "unsupported": 0,
+        "steps": 13,
+        "seconds": 319.8
+      }
+    ],
+    "agent/B4": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 0,
+        "steps": 7,
+        "seconds": 219.8
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 2063.0
+      }
+    ],
+    "agent/B5": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 2,
+        "unsupported": 0,
+        "steps": 13,
+        "seconds": 332.4
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 2,
+        "unsupported": 0,
+        "steps": 14,
+        "seconds": 312.4
+      }
+    ],
+    "agent/B6": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 10,
+        "seconds": 321.6
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 10,
+        "seconds": 323.7
+      }
+    ],
+    "agent/B7": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 476.0
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 419.6
+      }
+    ],
+    "agent/B8": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 311.2
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 245.1
+      }
+    ],
+    "agent/Q1": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 5,
+        "seconds": 91.1
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 5,
+        "seconds": 85.6
+      }
+    ],
+    "agent/Q2": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "facts_ok": false,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 101.5
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 0.3333333333333333,
+        "facts_ok": false,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 95.3
+      }
+    ],
+    "agent/Q3": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 8,
+        "unsupported": 0,
+        "steps": 6,
+        "seconds": 98.0
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 8,
+        "unsupported": 0,
+        "steps": 6,
+        "seconds": 93.6
+      }
+    ],
+    "agent/Q4": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 88.8
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 3,
+        "seconds": 52.8
+      }
+    ],
+    "agent/Q5": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 6,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 74.8
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "precision": 1.0,
+        "recall": 1.0,
+        "facts_ok": true,
+        "claims": 6,
+        "unsupported": 0,
+        "steps": 4,
+        "seconds": 52.8
+      }
+    ]
+  }
+}
