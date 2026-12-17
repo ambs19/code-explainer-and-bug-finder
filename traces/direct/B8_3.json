@@ -1,0 +1,25 @@
+{
+  "model": "qwen3:8b",
+  "setup": "direct",
+  "status": "done",
+  "final": {
+    "symbol": "partition_all",
+    "summary": "The `partition_all` function raises a LookupError when the length of the sequence is not evenly divisible by `n`, instead of returning a tuple with the remaining elements. This is due to an incorrect check for the length of the sequence and an attempt to calculate where the padding starts.",
+    "bug_location": "toolz/itertoolz.py:733",
+    "fix": {
+      "file": "toolz/itertoolz.py",
+      "old": "if prev[end - 1] is no_pad or prev[end] is not no_pad:\n                 raise LookupError(\n                     'The sequence passed to `parition_all` has invalid length'\n                 )",
+      "new": "if prev[end - 1] is no_pad:\n                 raise LookupError(\n                     'The sequence passed to `partition_all` has invalid length'\n                 )"
+    },
+    "related": [
+      "partition",
+      "zip_longest",
+      "itertools"
+    ]
+  },
+  "raw_reply": "{\n  \"symbol\": \"partition_all\",\n  \"summary\": \"The `partition_all` function raises a LookupError when the length of the sequence is not evenly divisible by `n`, instead of returning a tuple with the remaining elements. This is due to an incorrect check for the length of the sequence and an attempt to calculate where the padding starts.\",\n  \"bug_location\": \"toolz/itertoolz.py:733\",\n  \"fix\": {\n    \"file\": \"toolz/itertoolz.py\",\n    \"old\": \"if prev[end - 1] is no_pad or prev[end] is not no_pad:\\n                 raise LookupError(\\n                     'The sequence passed to `parition_all` has invalid length'\\n                 )\",\n    \"new\": \"if prev[end - 1] is no_pad:\\n                 raise LookupError(\\n                     'The sequence passed to `partition_all` has invalid length'\\n                 )\"\n  },\n  \"related\": [\"partition\", \"zip_longest\", \"itertools\"]\n}",
+  "seconds": 281.0,
+  "steps": 1,
+  "question": "list(partition_all(2, [1, 2, 3, 4, 5])) raises LookupError about an invalid length instead of returning [(1, 2), (3, 4), (5,)].",
+  "pasted_file": "toolz/itertoolz.py"
+}

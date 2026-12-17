@@ -1,0 +1,1 @@
+Pinned: pytoolz/toolz commit 451af60dec590a6010e2babdbf391ea8f815122f (2026-09-18), BSD license. test_package.py removed (needs pip install).

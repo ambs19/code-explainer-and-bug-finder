@@ -1,0 +1,27 @@
+{
+  "model": "qwen3:8b",
+  "setup": "direct",
+  "status": "done",
+  "final": {
+    "symbol": "merge_sorted",
+    "summary": "The `merge_sorted` function merges and sorts a collection of sorted collections. It works lazily and only keeps one value from each iterable in memory. It can also use a custom key function for sorting.",
+    "citations": [
+      "toolz/itertoolz.py:107: def merge_sorted(*seqs, **kwargs):",
+      "toolz/itertoolz.py:108:     \"\"\" Merge and sort a collection of sorted collections",
+      "toolz/itertoolz.py:123:     if len(seqs) == 0:",
+      "toolz/itertoolz.py:129:     if key is None:",
+      "toolz/itertoolz.py:132:         return _merge_sorted_binary_key(seqs, key)"
+    ],
+    "related": [
+      "_merge_sorted_binary",
+      "_merge_sorted_binary_key",
+      "heapq",
+      "itertools"
+    ]
+  },
+  "raw_reply": "{\n  \"symbol\": \"merge_sorted\",\n  \"summary\": \"The `merge_sorted` function merges and sorts a collection of sorted collections. It works lazily and only keeps one value from each iterable in memory. It can also use a custom key function for sorting.\",\n  \"citations\": [\n    \"toolz/itertoolz.py:107: def merge_sorted(*seqs, **kwargs):\",\n    \"toolz/itertoolz.py:108:     \\\"\\\"\\\" Merge and sort a collection of sorted collections\",\n    \"toolz/itertoolz.py:123:     if len(seqs) == 0:\",\n    \"toolz/itertoolz.py:129:     if key is None:\",\n    \"toolz/itertoolz.py:132:         return _merge_sorted_binary_key(seqs, key)\"\n  ],\n  \"related\": [\"_merge_sorted_binary\", \"_merge_sorted_binary_key\", \"heapq\", \"itertools\"]\n}",
+  "seconds": 225.8,
+  "steps": 1,
+  "question": "What does merge_sorted do, and which helper functions implement it?",
+  "pasted_file": "toolz/itertoolz.py"
+}

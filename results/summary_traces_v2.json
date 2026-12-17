@@ -1,0 +1,277 @@
+{
+  "summary": {
+    "direct": {
+      "bug_runs": 0,
+      "answered": null,
+      "localized_symbol": null,
+      "localized_line": null,
+      "localized_line_pm2": null,
+      "fixed": null,
+      "bug_unsupported_rate": null,
+      "bug_mean_seconds": null,
+      "qa_runs": 0,
+      "qa_answered": null,
+      "qa_related_precision": null,
+      "qa_related_recall": null,
+      "qa_facts": null,
+      "qa_unsupported_rate": null
+    },
+    "nochecks": {
+      "bug_runs": 0,
+      "answered": null,
+      "localized_symbol": null,
+      "localized_line": null,
+      "localized_line_pm2": null,
+      "fixed": null,
+      "bug_unsupported_rate": null,
+      "bug_mean_seconds": null,
+      "qa_runs": 0,
+      "qa_answered": null,
+      "qa_related_precision": null,
+      "qa_related_recall": null,
+      "qa_facts": null,
+      "qa_unsupported_rate": null
+    },
+    "agent": {
+      "bug_runs": 16,
+      "answered": 56.2,
+      "localized_symbol": 50.0,
+      "localized_line": 31.2,
+      "localized_line_pm2": 50.0,
+      "fixed": 37.5,
+      "bug_unsupported_rate": 3.0,
+      "bug_mean_seconds": 310.0,
+      "qa_runs": 0,
+      "qa_answered": null,
+      "qa_related_precision": null,
+      "qa_related_recall": null,
+      "qa_facts": null,
+      "qa_unsupported_rate": null
+    }
+  },
+  "per_task": {
+    "direct/B1": [],
+    "direct/B2": [],
+    "direct/B3": [],
+    "direct/B4": [],
+    "direct/B5": [],
+    "direct/B6": [],
+    "direct/B7": [],
+    "direct/B8": [],
+    "direct/Q1": [],
+    "direct/Q2": [],
+    "direct/Q3": [],
+    "direct/Q4": [],
+    "direct/Q5": [],
+    "nochecks/B1": [],
+    "nochecks/B2": [],
+    "nochecks/B3": [],
+    "nochecks/B4": [],
+    "nochecks/B5": [],
+    "nochecks/B6": [],
+    "nochecks/B7": [],
+    "nochecks/B8": [],
+    "nochecks/Q1": [],
+    "nochecks/Q2": [],
+    "nochecks/Q3": [],
+    "nochecks/Q4": [],
+    "nochecks/Q5": [],
+    "agent/B1": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 0,
+        "steps": 5,
+        "seconds": 127.8
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 5,
+        "unsupported": 0,
+        "steps": 5,
+        "seconds": 96.8
+      }
+    ],
+    "agent/B2": [
+      {
+        "answered": true,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 9,
+        "seconds": 203.5
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 381.1
+      }
+    ],
+    "agent/B3": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 13,
+        "seconds": 387.8
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 445.3
+      }
+    ],
+    "agent/B4": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 394.7
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 17,
+        "seconds": 544.5
+      }
+    ],
+    "agent/B5": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 3,
+        "unsupported": 1,
+        "steps": 11,
+        "seconds": 200.8
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 2,
+        "unsupported": 0,
+        "steps": 9,
+        "seconds": 181.2
+      }
+    ],
+    "agent/B6": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 13,
+        "seconds": 305.6
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": true,
+        "near_ok": true,
+        "fix_ok": true,
+        "claims": 4,
+        "unsupported": 0,
+        "steps": 8,
+        "seconds": 218.7
+      }
+    ],
+    "agent/B7": [
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 339.3
+      },
+      {
+        "answered": false,
+        "symbol_ok": false,
+        "line_ok": false,
+        "near_ok": false,
+        "fix_ok": false,
+        "claims": 0,
+        "unsupported": 0,
+        "steps": 20,
+        "seconds": 459.8
+      }
+    ],
+    "agent/B8": [
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 14,
+        "seconds": 299.2
+      },
+      {
+        "answered": true,
+        "symbol_ok": true,
+        "line_ok": false,
+        "near_ok": true,
+        "fix_ok": false,
+        "claims": 3,
+        "unsupported": 0,
+        "steps": 15,
+        "seconds": 374.2
+      }
+    ],
+    "agent/Q1": [],
+    "agent/Q2": [],
+    "agent/Q3": [],
+    "agent/Q4": [],
+    "agent/Q5": []
+  }
+}
